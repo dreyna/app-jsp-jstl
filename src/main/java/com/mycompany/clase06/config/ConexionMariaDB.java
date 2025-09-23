@@ -9,7 +9,7 @@ import java.sql.SQLException;
  */
 public class ConexionMariaDB {
     // Configuración de conexión
-    private static final String URL = "jdbc:mariadb://localhost:3306/dbusuario";
+    private static final String URL = "jdbc:mariadb://localhost:3308/bdusuario";
     private static final String USER = "root";
     private static final String PASSWORD = "";
 
